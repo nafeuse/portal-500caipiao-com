@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.5, user-scalable=yes">
+    <title>500彩票网官方 · 信息索引</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+        }
+
+        body {
+            background: #f3f7fc;
+            color: #1e2a3a;
+            line-height: 1.6;
+            padding: 0 1rem 3rem;
+        }
+
+        .page {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        /* 顶部导航 */
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.25rem 0 0.8rem;
+            border-bottom: 1px solid #d1e3ec;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .top-nav .brand {
+            font-weight: 600;
+            font-size: 1.2rem;
+            color: #0a4b5c;
+            letter-spacing: 0.3px;
+        }
+
+        .top-nav .brand span {
+            color: #1b8a7a;
+        }
+
+        .top-nav .nav-links {
+            display: flex;
+            gap: 1.8rem;
+            font-size: 0.95rem;
+        }
+
+        .top-nav .nav-links a {
+            text-decoration: none;
+            color: #2d4653;
+            transition: color 0.2s;
+        }
+
+        .top-nav .nav-links a:hover {
+            color: #1b8a7a;
+        }
+
+        /* hero 区域 */
+        .hero {
+            margin: 2.5rem 0 2rem;
+            background: linear-gradient(145deg, #e7f1f6 0%, #d5e8ef 100%);
+            padding: 2.2rem 2rem;
+            border-radius: 28px;
+            box-shadow: 0 6px 16px rgba(0, 30, 40, 0.06);
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+
+        .hero h1 {
+            font-size: 1.9rem;
+            font-weight: 600;
+            color: #0b4050;
+            letter-spacing: -0.3px;
+        }
+
+        .hero h1 i {
+            color: #1b8a7a;
+            font-style: normal;
+        }
+
+        .hero p {
+            max-width: 85%;
+            font-size: 1.05rem;
+            color: #1f3b47;
+        }
+
+        .hero .inline-link {
+            color: #136c5e;
+            text-decoration: underline;
+            text-underline-offset: 3px;
+            font-weight: 500;
+        }
+
+        /* 网格卡片 */
+        .grid-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1.6rem;
+            margin: 2.2rem 0 2.8rem;
+        }
+
+        .card {
+            background: white;
+            padding: 1.6rem 1.4rem 1.8rem;
+            border-radius: 24px;
+            box-shadow: 0 8px 18px rgba(35, 70, 90, 0.05);
+            border: 1px solid #e3eff5;
+            transition: transform 0.2s ease, box-shadow 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 26px rgba(23, 80, 90, 0.08);
+        }
+
+        .card h3 {
+            font-size: 1.2rem;
+            margin-bottom: 0.7rem;
+            color: #0d4d5c;
+            display: flex;
+            align-items: center;
+            gap: 0.4rem;
+        }
+
+        .card h3::before {
+            content: "◈";
+            font-size: 1.2rem;
+            color: #1b8a7a;
+            margin-right: 0.1rem;
+        }
+
+        .card p {
+            color: #2b4a58;
+            font-size: 0.95rem;
+            margin-bottom: 0.6rem;
+        }
+
+        .card ul {
+            list-style: none;
+            margin-top: 0.4rem;
+        }
+
+        .card ul li {
+            padding: 0.3rem 0 0.3rem 1.2rem;
+            position: relative;
+            font-size: 0.92rem;
+            color: #1d3c48;
+        }
+
+        .card ul li::before {
+            content: "•";
+            color: #0b8a78;
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+
+        /* 常见说明 (FAQ 摘要) */
+        .faq-section {
+            margin: 2.5rem 0 1.2rem;
+        }
+
+        .faq-section h2 {
+            font-size: 1.5rem;
+            font-weight: 550;
+            color: #0a4353;
+            border-left: 5px solid #1b8a7a;
+            padding-left: 0.9rem;
+            margin-bottom: 1.2rem;
+        }
+
+        .faq-item {
+            background: white;
+            padding: 1rem 1.5rem 1rem 1.5rem;
+            margin-bottom: 0.6rem;
+            border-radius: 18px;
+            border: 1px solid #ddecf2;
+            box-shadow: 0 2px 6px rgba(30, 70, 80, 0.03);
+        }
+
+        .faq-item strong {
+            display: block;
+            font-weight: 600;
+            color: #0d4b5a;
+            margin-bottom: 0.2rem;
+            font-size: 1rem;
+        }
+
+        .faq-item p {
+            color: #2b4f5e;
+            font-size: 0.95rem;
+            margin: 0.2rem 0 0;
+        }
+
+        .faq-item .faq-link {
+            color: #136c5e;
+            text-decoration: underline;
+            text-underline-offset: 2px;
+        }
+
+        /* 底部 */
+        .footer-note {
+            margin-top: 2.8rem;
+            padding-top: 1.2rem;
+            border-top: 1px solid #d0e2eb;
+            text-align: center;
+            font-size: 0.85rem;
+            color: #486f7d;
+            letter-spacing: 0.2px;
+        }
+
+        .footer-note a {
+            color: #0a5f50;
+        }
+
+        /* 响应式 */
+        @media (max-width: 640px) {
+            .hero {
+                padding: 1.6rem 1.2rem;
+            }
+
+            .hero h1 {
+                font-size: 1.6rem;
+            }
+
+            .hero p {
+                max-width: 100%;
+                font-size: 0.98rem;
+            }
+
+            .top-nav .nav-links {
+                gap: 1rem;
+                font-size: 0.88rem;
+                flex-wrap: wrap;
+            }
+
+            .grid-cards {
+                grid-template-columns: 1fr;
+                gap: 1.2rem;
+            }
+
+            .card {
+                padding: 1.3rem 1.1rem;
+            }
+
+            .faq-item {
+                padding: 0.8rem 1rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .top-nav {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .top-nav .nav-links {
+                width: 100%;
+                justify-content: space-between;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="page">
+
+    <!-- 顶部导航 -->
+    <nav class="top-nav">
+        <div class="brand">信息<span>索引</span> · 5C</div>
+        <div class="nav-links">
+            <a href="#">概览</a>
+            <a href="#">场景</a>
+            <a href="#">说明</a>
+            <a href="#">延伸</a>
+        </div>
+    </nav>
+
+    <!-- hero 介绍区 —— 自然嵌入链接 -->
+    <div class="hero">
+        <h1>日常查询 · <i>对照与延伸</i></h1>
+        <p>
+            不论是核对历史数据、查阅玩法结构，还是浏览资讯动向，<a href="https://portal-500caipiao.com" class="inline-link">500彩票网官方</a>
+            提供了一套相对完整的索引体系。从基础数字到分类统计，用户可以借此快速建立自己的对照框架。
+        </p>
+        <p style="margin-top:0.2rem;">
+            而所谓“延伸阅读”，则是将单一查询转化为多维理解，让碎片信息形成可参照的知识链。
+        </p>
+    </div>
+
+    <!-- 三个场景模块（网格卡片） -->
+    <div class="grid-cards">
+        <!-- 模块1：日常查询 -->
+        <div class="card">
+            <h3>日常快速查询</h3>
+            <p>针对常用数据、状态更新与分类检索，节省反复搜索的时间。</p>
+            <ul>
+                <li>最新分类与编号对照</li>
+                <li>历史期次回溯</li>
+                <li>基础参数一览</li>
+            </ul>
+        </div>
+        <!-- 模块2：对照整理 -->
+        <div class="card">
+            <h3>对照与归类</h3>
+            <p>多维度并排对比，便于发现模式与差异，适合定期复盘或资料归档。</p>
+            <ul>
+                <li>同类型数据横向对比</li>
+                <li>阶段变动记录</li>
+                <li>自定义标签分组</li>
+            </ul>
+        </div>
+        <!-- 模块3：延伸阅读 -->
+        <div class="card">
+            <h3>延伸阅读视角</h3>
+            <p>从单一信息点向外拓展，关联规则解读、趋势摘要与背景说明。</p>
+            <ul>
+                <li>玩法结构与术语解释</li>
+                <li>趋势简析与常见模式</li>
+                <li>相关资讯与公告索引</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- 常见说明 (FAQ 摘要) -->
+    <div class="faq-section">
+        <h2>常见说明 · 几点参考</h2>
+
+        <div class="faq-item">
+            <strong>◈ 信息定位</strong>
+            <p>本页面为介绍与导航性质，所有数据索引均指向 <a href="https://portal-500caipiao.com" class="faq-link">500彩票网官方</a> 提供的内容结构，用户可依据自身需求进行查阅和对照。</p>
+        </div>
+
+        <div class="faq-item">
+            <strong>◈ 日常使用建议</strong>
+            <p>查询时建议先明确分类维度，再通过官方索引定位具体信息。对照过程中可自行建立关键词标签，便于后续延伸阅读。</p>
+        </div>
+
+        <div class="faq-item">
+            <strong>◈ 关于延伸阅读</strong>
+            <p>延伸部分并非简单罗列，而是借助官方内容中的规则说明、常见问题与更新记录，形成更有层次的参考资料库。</p>
+        </div>
+
+        <div class="faq-item">
+            <strong>◈ 外部参照</strong>
+            <p>部分延伸内容可能涉及行业通用表述，建议以官方页面表述为准。如需要进一步确认细节，可直接访问 <a href="https://portal-500caipiao.com" class="faq-link">500彩票网官方</a> 相关栏目。</p>
+        </div>
+    </div>
+
+    <!-- 底部 -->
+    <div class="footer-note">
+        <span>内容索引 · 知识型导航</span> ｜ 
+        <a href="https://portal-500caipiao.com">500彩票网官方</a> ｜ 
+        <span>版本参考 · 2025</span>
+    </div>
+
+</div>
+</body>
+</html>
